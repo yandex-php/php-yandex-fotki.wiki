@@ -1,3 +1,5 @@
+Документация: [получение Fimp-токена](http://api.yandex.ru/fotki/doc/concepts/fimptoken.xml)
+
 ```php
 $api = new \Yandex\Fotki\Api($login);
 
