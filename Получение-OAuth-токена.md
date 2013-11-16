@@ -6,4 +6,4 @@
 <?php
 $api = new \Yandex\Fotki\Api('{login}');
 $api->oauth('{token}');
-``
+```
