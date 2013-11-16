@@ -1,4 +1,5 @@
 Документация: [получение Fimp-токена](http://api.yandex.ru/fotki/doc/concepts/fimptoken.xml)
+
 **Fimp-авторизация отмечена как deprecated**
 
 ```php
